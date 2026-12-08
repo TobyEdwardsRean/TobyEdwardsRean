@@ -29,10 +29,10 @@ I'm a Software Engineer with a background in education, healthcare administratio
 
 My pinned repositories showcase projects completed during the Makers Academy Software Engineering Bootcamp spanning full-stack web development, native Android development and API integrations, all built using Agile methodologies and test-driven development principles:
 
-- 🌍 **The Daily Planet** – A MERN application integrating external APIs, browser geolocation and AI services.
-- 👥 **LifeVault** – A Facebook-inspired social media platform built with the MERN stack.
-- 🚀 **TARDIS Travel** – A Flask application featuring property listings, booking workflows and PostgreSQL.
-- 🍩 **HomerGrabs** – A native Android Hangman game built with Kotlin and Jetpack Compose.
+- 🌍 **[The Daily Planet](https://github.com/TobyEdwardsRean/the-daily-planet)** – A MERN application integrating external APIs, browser geolocation and AI services.
+- 👥 **[LifeVault](https://github.com/TobyEdwardsRean/life-vault)** – A Facebook-inspired social media platform built with the MERN stack.
+- 🚀 **[TARDIS Travel](https://github.com/TobyEdwardsRean/tardis-travel)** – A Flask application featuring property listings, booking workflows and PostgreSQL.
+- 🍩 **[HomerGrabs](https://github.com/TobyEdwardsRean/homer-grabs)** – A native Android Hangman game built with Kotlin and Jetpack Compose.
 
 Across these projects I gained experience with automated testing using Jest, Pytest and Playwright, while collaborating within Agile teams using Git, GitHub, pair programming and code reviews.
 
